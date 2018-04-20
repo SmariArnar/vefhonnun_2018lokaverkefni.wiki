@@ -8,3 +8,5 @@ Fattaði að allt efnið og það sem ég gerði við síðunni er til einskis �
 3.Skrifa inn á vefsíðuna um fyrirtækið.
 4.Setja inn kvikanir(animation, transistion, transform)
 5.Þarf að setja meira inn á útgáfustýringunni á github, projects, milestones, skrifa meira í greinagerð.
+20.4.2018:
+Kláraði verkefnið að mestu, setti allt inn í síðunni sem ég skrifaði niður í gær, kannski eina er að setja meira í útgáfustýringuna. Þarf kannski aðeins að lagfæra vefsíðunna ætla að spyrja kennaran í næsta tíma um hvort þetta verkefnið sé vel gert. Þarf kannski að lagfæra eitthvað smá en ætla að láta hér með standa í bili.
